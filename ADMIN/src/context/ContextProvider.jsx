@@ -23,7 +23,7 @@ const ContextProvider = ({children}) => {
     var [ productID, setProductID ] = useState('')
 
 
-    const url = 'http://localhost:5000'
+    const url = "https://royal-romance.onrender.com"
 
 
     const productAddFun = async (e) => {
