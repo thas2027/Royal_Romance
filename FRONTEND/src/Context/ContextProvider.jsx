@@ -9,8 +9,8 @@ const ContextProvider = ({ children }) => {
 
   const navigate = useNavigate();
   
-  // const url = "https://thaslifa.onrender.com";
-  const url = "http://localhost:5000"
+  
+  const url = "https://royal-romance.onrender.com"
 
   
   const [productData, setProductData] = useState([]);
